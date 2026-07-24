@@ -1,0 +1,7 @@
+requests
+pandas
+Biopython
+ipykernel
+scipy
+seaborn
+matplotlib
